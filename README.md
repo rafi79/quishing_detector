@@ -1,5 +1,9 @@
 # AI-Based QR Code Phishing (Quishing) Detection Framework
 
+
+https://github.com/user-attachments/assets/04b15a83-ce03-41c9-bd7e-f7c76cf6351b
+
+
 A working prototype implementing the framework described in the paper:
 QR code image → decoded URL → feature analysis → ML classification → verdict.
 
