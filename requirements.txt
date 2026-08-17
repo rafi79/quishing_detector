@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+xgboost
+qrcode
+opencv-python
+Pillow
+joblib
+# pyzbar is optional: only used as a fallback decoder if OpenCV's built-in
+# QRCodeDetector doesn't find a code. Skip it if you hit install issues
+# (e.g. the Windows libzbar/libiconv DLL problem) -- the pipeline works
+# fully without it.
+# pyzbar

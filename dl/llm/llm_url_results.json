@@ -1,0 +1,50 @@
+[
+  {
+    "file": "legit1.png",
+    "true_label": "legitimate",
+    "url": "https://www.google.com",
+    "raw_response": "VERDICT: LEGITIMATE\nREASON: The URL is correctly formatted with \"www\" before the domain name, indicating it's a valid website belonging to Google.",
+    "prediction": "legitimate",
+    "correct": true
+  },
+  {
+    "file": "legit2.png",
+    "true_label": "legitimate",
+    "url": "https://en.wikipedia.org/wiki/QR_code",
+    "raw_response": "VERDICT: LEGITIMATE\nREASON: The URL is correctly formatted with \"en.wikipedia.org\" as the base domain, indicating it's a legitimate Wikipedia page about QR codes.",
+    "prediction": "legitimate",
+    "correct": true
+  },
+  {
+    "file": "legit3.png",
+    "true_label": "legitimate",
+    "url": "https://github.com/anthropics",
+    "raw_response": "VERDICT: SUSPICIOUS\nREASON: The URL contains \"github\" but is missing the leading slash \"/\", which is required for proper protocol handling (HTTP). Additionally, the use of \"/anthropics\" suggests an attempt at obfuscating the intended domain by wrapping it with additional slashes, which can be indicative of a phishing or malicious intent.",
+    "prediction": "suspicious",
+    "correct": false
+  },
+  {
+    "file": "phishing1.png",
+    "true_label": "suspicious",
+    "url": "http://secure-paypal-login.account-verify.xyz/webscr?cmd=confirm",
+    "raw_response": "VERDICT: SUSPICIOUS\nREASON: The URL contains an unusual TLD (xyz) and appears to be attempting to disguise PayPal's official secure login page by wrapping \"account-verify\" around PayPal's brand name. PayPal typically uses .com or .net as their TLDs.",
+    "prediction": "suspicious",
+    "correct": true
+  },
+  {
+    "file": "phishing2.png",
+    "true_label": "suspicious",
+    "url": "http://192.168.5.23/login.php?user=reset",
+    "raw_response": "VERDICT: SUSPICIOUS\nREASON: The URL contains an unusual TLD (.php) and appears to be attempting to disguise itself as a legitimate login page by wrapping the brand name \"Reset\" around the shortened version of the domain.",
+    "prediction": "suspicious",
+    "correct": true
+  },
+  {
+    "file": "phishing3.png",
+    "true_label": "suspicious",
+    "url": "bit.ly/3xAbCd99",
+    "raw_response": "VERDICT: SUSPICIOUS\nREASON: The URL contains \"bit.ly\", which is often used by social media platforms to shorten links. However, without additional context, it's difficult to determine if this specific shortened link is legitimate.",
+    "prediction": "suspicious",
+    "correct": true
+  }
+]

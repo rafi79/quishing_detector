@@ -1,0 +1,10 @@
+# Deep learning extension requirements (separate from the base requirements.txt
+# so the classical pipeline stays lightweight for anyone who doesn't need this part).
+
+# For dl/train_char_cnn.py (run locally or on Kaggle):
+torch
+
+# Additionally needed for dl/train_transformer_content.py (run on Kaggle):
+transformers
+datasets
+accelerate

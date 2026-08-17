@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Large raw dataset files, regenerated via data/fetch_dataset.sh (the ~22MB
+# CSV shouldn't bloat the repo; the small augmentation domain lists are also
+# excluded for consistency, all three are one script away from restored).
+data/malicious_urls.csv
+data/opendns_top_domains.txt
+data/top_domains.json
+
+# NOTE: trained model checkpoints (models/*.joblib, *.json, *.pt) are
+# intentionally NOT ignored -- they're small (a few MB total) and having
+# them in the repo means predict.py / webapp/app.py work immediately after
+# cloning, without requiring a full retrain first.
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Flask runtime artifacts
+webapp/_tmp_upload.png
+*.log

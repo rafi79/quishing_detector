@@ -1,0 +1,15 @@
+# VLM tamper-detection module requirements (separate from requirements-dl.txt)
+#
+# IMPORTANT: transformers>=5.0 breaks loading for many trust_remote_code=True
+# models (including Moondream2) with:
+#   AttributeError: 'HfMoondream' object has no attribute 'all_tied_weights_keys'
+# This is a known, widely-reported issue (transformers v5's tied-weights
+# initialization changed in a way older custom modeling code doesn't
+# support yet) -- not a bug in this project. Pin below v5 until Moondream's
+# remote code is updated for v5 compatibility.
+transformers<5
+torch
+pillow
+einops
+qrcode
+scikit-learn

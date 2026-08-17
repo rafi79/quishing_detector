@@ -1,0 +1,50 @@
+[
+  {
+    "file": "legit1.png",
+    "true_label": "legitimate",
+    "url": "https://www.google.com",
+    "raw_response": "SUSPICIOUS.",
+    "prediction": "suspicious",
+    "correct": false
+  },
+  {
+    "file": "legit2.png",
+    "true_label": "legitimate",
+    "url": "https://en.wikipedia.org/wiki/QR_code",
+    "raw_response": "SUSPICIOUS.",
+    "prediction": "suspicious",
+    "correct": false
+  },
+  {
+    "file": "legit3.png",
+    "true_label": "legitimate",
+    "url": "https://github.com/anthropics",
+    "raw_response": "SUSPICIOUS.",
+    "prediction": "suspicious",
+    "correct": false
+  },
+  {
+    "file": "phishing1.png",
+    "true_label": "suspicious",
+    "url": "http://secure-paypal-login.account-verify.xyz/webscr?cmd=confirm",
+    "raw_response": "SUSPICIOUS. The URL appears to encode a URL that looks suspicious or potentially malicious.",
+    "prediction": "suspicious",
+    "correct": true
+  },
+  {
+    "file": "phishing2.png",
+    "true_label": "suspicious",
+    "url": "http://192.168.5.23/login.php?user=reset",
+    "raw_response": "SUSPICIOUS. The URL appears to encode a potentially malicious link designed to impersonate a legitimate service or brand.",
+    "prediction": "suspicious",
+    "correct": true
+  },
+  {
+    "file": "phishing3.png",
+    "true_label": "suspicious",
+    "url": "bit.ly/3xAbCd99",
+    "raw_response": "SUSPICIOUS.",
+    "prediction": "suspicious",
+    "correct": true
+  }
+]

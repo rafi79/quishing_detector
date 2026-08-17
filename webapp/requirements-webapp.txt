@@ -1,0 +1,11 @@
+flask
+joblib
+pandas
+scikit-learn
+xgboost
+torch
+opencv-python
+qrcode
+pillow
+# transformers only needed if you use the "Get AI reasoning" button (lazy-loaded)
+transformers

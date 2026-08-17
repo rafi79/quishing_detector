@@ -1,0 +1,163 @@
+{
+  "metrics": {
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "avg_inference_s": 1.0721662163734436,
+    "n_samples": 20,
+    "model": "moondream2_zeroshot"
+  },
+  "per_sample": [
+    {
+      "file": "clean_0000.png",
+      "label": "clean",
+      "base_url": "http://amaz0n-security-check.tk/verify",
+      "raw_response": "SINGLE",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0001.png",
+      "label": "clean",
+      "base_url": "http://secure-paypal-login.account-verify.xyz/webscr",
+      "raw_response": "SINGLE",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0002.png",
+      "label": "clean",
+      "base_url": "https://www.google.com",
+      "raw_response": "SINGLE\nA single, separate patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0003.png",
+      "label": "clean",
+      "base_url": "http://bank-secure-update.ml/confirm",
+      "raw_response": "SINGLE",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0004.png",
+      "label": "clean",
+      "base_url": "https://www.microsoft.com",
+      "raw_response": "SINGLE\nA single, continuous patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0005.png",
+      "label": "clean",
+      "base_url": "https://www.nytimes.com",
+      "raw_response": "SINGLE\nA single, continuous patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0006.png",
+      "label": "clean",
+      "base_url": "http://192.168.5.23/login.php?user=reset",
+      "raw_response": "SINGLE\nA single, continuous patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0007.png",
+      "label": "clean",
+      "base_url": "https://www.microsoft.com",
+      "raw_response": "SINGLE\nA single, continuous patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0008.png",
+      "label": "clean",
+      "base_url": "https://www.apple.com",
+      "raw_response": "SINGLE\nA single, continuous patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "clean_0009.png",
+      "label": "clean",
+      "base_url": "https://www.amazon.com",
+      "raw_response": "SINGLE\nA single, continuous patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0000.png",
+      "label": "tampered",
+      "base_url": "https://en.wikipedia.org/wiki/QR_code",
+      "malicious_url": "http://amaz0n-security-check.tk/verify",
+      "raw_response": "SINGLE\nA second, separate pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0001.png",
+      "label": "tampered",
+      "base_url": "https://www.apple.com",
+      "malicious_url": "http://bank-secure-update.ml/confirm",
+      "raw_response": "SINGLE\nA second, separate patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0002.png",
+      "label": "tampered",
+      "base_url": "http://apple-id-locked.support-case.info/unlock",
+      "malicious_url": "http://apple-id-locked.support-case.info/unlock",
+      "raw_response": "SINGLE",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0003.png",
+      "label": "tampered",
+      "base_url": "https://www.amazon.com",
+      "malicious_url": "http://192.168.5.23/login.php?user=reset",
+      "raw_response": "SINGLE\nA second, separate pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0004.png",
+      "label": "tampered",
+      "base_url": "https://www.microsoft.com",
+      "malicious_url": "http://bit.ly/3xAbCd99",
+      "raw_response": "SINGLE\nA second, separate pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0005.png",
+      "label": "tampered",
+      "base_url": "http://bank-secure-update.ml/confirm",
+      "malicious_url": "http://bank-secure-update.ml/confirm",
+      "raw_response": "SINGLE",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0006.png",
+      "label": "tampered",
+      "base_url": "https://www.apple.com",
+      "malicious_url": "http://192.168.5.23/login.php?user=reset",
+      "raw_response": "SINGLE\nA second, separate patch of pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0007.png",
+      "label": "tampered",
+      "base_url": "https://www.google.com",
+      "malicious_url": "http://secure-paypal-login.account-verify.xyz/webscr",
+      "raw_response": "SINGLE\nA second, separate pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0008.png",
+      "label": "tampered",
+      "base_url": "https://www.microsoft.com",
+      "malicious_url": "http://bank-secure-update.ml/confirm",
+      "raw_response": "SINGLE\nA second, separate pattern is layered on top of the main code.",
+      "prediction": "clean"
+    },
+    {
+      "file": "tampered_0009.png",
+      "label": "tampered",
+      "base_url": "http://apple-id-locked.support-case.info/unlock",
+      "malicious_url": "http://bank-secure-update.ml/confirm",
+      "raw_response": "SINGLE",
+      "prediction": "clean"
+    }
+  ]
+}
